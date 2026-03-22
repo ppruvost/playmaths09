@@ -4,84 +4,109 @@
 
 const questions = [
   {
-    question: "D’après le graphique, combien de solutions a l’équation f(x) = 0 ?",
-    options: ["Aucune solution", "Une solution", "Deux solutions", "Une infinité de solutions"],
-    graphique: "parabole_au_dessus_axe.png",
-    bonne_reponse: "Aucune solution",
-    explication: "La courbe ne coupe pas l’axe des abscisses, donc f(x) = 0 n’a aucune solution."
+    question: "Que se passe-t-il lorsqu’un rayon lumineux arrive sur un miroir ?",
+    options: ["Il disparaît", "Il est réfléchi", "Il est absorbé", "Il change de couleur"],
+    graphique: "rayon_reflexion_miroir.png",
+    bonne_reponse: "Il est réfléchi",
+    explication: "La lumière est renvoyée dans le même milieu : c’est la réflexion."
   },
   {
-    question: "Combien de solutions possède l’équation f(x) = 0 pour cette représentation graphique ?",
-    options: ["0", "1", "2", "3"],
-    graphique: "parabole_tangente_axe.png",
-    bonne_reponse: "1",
-    explication: "La parabole touche l’axe des abscisses en un seul point : il y a une solution."
+    question: "Quelle relation existe entre l’angle d’incidence i et l’angle réfléchi i’ ?",
+    options: ["i = i’", "i > i’", "i < i’", "i + i’ = 90°"],
+    graphique: "angles_reflexion.png",
+    bonne_reponse: "i = i’",
+    explication: "Selon la loi de la réflexion, l’angle d’incidence est égal à l’angle réfléchi."
   },
   {
-    question: "D’après le graphique ci-dessous, combien de solutions a l’équation f(x) = 0 ?",
-    options: ["Aucune", "Une", "Deux", "Impossible à savoir"],
-    graphique: "parabole_coupe_deux_fois.png",
-    bonne_reponse: "Deux",
-    explication: "La courbe coupe l’axe des abscisses en deux points distincts."
-  },
-  {
-    question: "Que peut-on dire du nombre de solutions de f(x) = 0 si la parabole est entièrement au-dessus de l’axe des abscisses ?",
-    options: ["0 solution", "1 solution", "2 solutions", "Cela dépend du sommet"],
-    graphique: "parabole_au_dessus.png",
-    bonne_reponse: "0 solution",
-    explication: "Si la courbe ne coupe pas l’axe des abscisses, l’équation f(x) = 0 n’a pas de solution."
-  },
-  {
-    question: "Si la parabole coupe l’axe des abscisses en deux points, combien y a-t-il de solutions ?",
-    options: ["Aucune", "Une", "Deux", "Trois"],
-    graphique: "parabole_deux_intersections.png",
-    bonne_reponse: "Deux",
-    explication: "Chaque point d’intersection avec l’axe des abscisses correspond à une solution."
-  },
-  {
-    question: "Sur ce graphique, la parabole touche l’axe des abscisses sans le couper. Combien y a-t-il de solutions ?",
-    options: ["0", "1", "2", "Cela dépend de x"],
-    graphique: "parabole_touche.png",
-    bonne_reponse: "1",
-    explication: "La parabole est tangente à l’axe des abscisses : il y a une solution double."
-  },
-  {
-    question: "Que représentent les solutions de l’équation f(x) = 0 sur un graphique ?",
+    question: "Que représente la normale dans une expérience de réflexion ?",
     options: [
-      "Les points où la courbe coupe l’axe des abscisses",
-      "Le sommet de la parabole",
-      "Les points où f(x) est maximal",
-      "Les intersections avec l’axe des ordonnées"
+      "Une ligne parallèle à la surface",
+      "Une ligne perpendiculaire à la surface",
+      "Le rayon lumineux",
+      "La direction du miroir"
     ],
-    graphique: "parabole_axes.png",
-    bonne_reponse: "Les points où la courbe coupe l’axe des abscisses",
-    explication: "Les solutions sont les abscisses des points où f(x) = 0."
+    graphique: "normale_surface.png",
+    bonne_reponse: "Une ligne perpendiculaire à la surface",
+    explication: "La normale est une droite perpendiculaire à la surface au point d’impact."
   },
   {
-    question: "Si le sommet de la parabole est situé sous l’axe des abscisses, combien de solutions peut-on avoir ?",
-    options: ["0", "1", "2", "Impossible à déterminer"],
-    graphique: "sommet_sous_axe.png",
-    bonne_reponse: "2",
-    explication: "Une parabole de degré 2 avec un sommet sous l’axe coupe l’axe des abscisses en deux points."
-  },
-  {
-    question: "Si le sommet de la parabole est exactement sur l’axe des abscisses, combien y a-t-il de solutions ?",
-    options: ["0", "1", "2", "Une infinité"],
-    graphique: "sommet_sur_axe.png",
-    bonne_reponse: "1",
-    explication: "La parabole touche l’axe des abscisses en un seul point."
-  },
-  {
-    question: "Dans un contexte professionnel, que représente graphiquement une solution de f(x) = 0 ?",
+    question: "Que se passe-t-il lorsqu’un rayon lumineux passe de l’air au plexiglas ?",
     options: [
-      "Un seuil où le coût ou le bénéfice est nul",
-      "Le maximum de production",
-      "La variation de la fonction",
-      "La pente de la courbe"
+      "Il disparaît",
+      "Il est réfléchi uniquement",
+      "Il change de direction",
+      "Il reste identique"
     ],
-    graphique: "seuil_rentabilite.png",
-    bonne_reponse: "Un seuil où le coût ou le bénéfice est nul",
-    explication: "Graphiquement, f(x) = 0 correspond souvent à un seuil de rentabilité."
+    graphique: "refraction_air_plexiglas.png",
+    bonne_reponse: "Il change de direction",
+    explication: "La lumière subit une réfraction lorsqu’elle change de milieu."
+  },
+  {
+    question: "Quelle grandeur caractérise un milieu transparent ?",
+    options: ["La masse", "La vitesse", "L’indice de réfraction", "La température"],
+    graphique: "indice_refraction.png",
+    bonne_reponse: "L’indice de réfraction",
+    explication: "L’indice de réfraction mesure la capacité d’un milieu à dévier la lumière."
+  },
+  {
+    question: "Dans la loi de Snell-Descartes, que signifie n1 ?",
+    options: [
+      "L’angle d’incidence",
+      "L’indice du premier milieu",
+      "La vitesse de la lumière",
+      "La distance parcourue"
+    ],
+    graphique: "loi_snell_schema.png",
+    bonne_reponse: "L’indice du premier milieu",
+    explication: "n1 correspond à l’indice du milieu d’où vient la lumière."
+  },
+  {
+    question: "Que se passe-t-il si l’angle d’incidence dépasse l’angle limite ?",
+    options: [
+      "La lumière disparaît",
+      "La lumière est totalement réfléchie",
+      "La lumière traverse toujours",
+      "La lumière ralentit"
+    ],
+    graphique: "reflexion_totale.png",
+    bonne_reponse: "La lumière est totalement réfléchie",
+    explication: "C’est le phénomène de réflexion totale."
+  },
+  {
+    question: "Dans quel cas observe-t-on la réflexion totale ?",
+    options: [
+      "Air vers verre",
+      "Verre vers air avec grand angle",
+      "Dans le vide",
+      "Sur un miroir uniquement"
+    ],
+    graphique: "angle_limite_schema.png",
+    bonne_reponse: "Verre vers air avec grand angle",
+    explication: "La réflexion totale se produit quand la lumière passe d’un milieu plus réfringent vers un moins réfringent avec un angle suffisant."
+  },
+  {
+    question: "Pourquoi utilise-t-on la réflexion totale dans les fibres optiques ?",
+    options: [
+      "Pour ralentir la lumière",
+      "Pour changer sa couleur",
+      "Pour la garder confinée dans le câble",
+      "Pour l’absorber"
+    ],
+    graphique: "fibre_optique.png",
+    bonne_reponse: "Pour la garder confinée dans le câble",
+    explication: "La réflexion totale permet de guider la lumière sur de longues distances."
+  },
+  {
+    question: "Dans un milieu homogène et transparent, comment se propage la lumière ?",
+    options: [
+      "En cercle",
+      "En ligne droite",
+      "En zigzag",
+      "De manière aléatoire"
+    ],
+    graphique: "propagation_rectiligne.png",
+    bonne_reponse: "En ligne droite",
+    explication: "La lumière se propage de façon rectiligne dans un milieu homogène."
   }
 ];
 
